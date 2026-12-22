@@ -2,5 +2,5 @@ pycryptodomex
 bottle
 plyvel
 base58
-ecdsa
+ecdsa>=0.19.2
 requests
